@@ -1,1 +1,1 @@
-Welcome to the beerus wiki!
+Weekly Updates: https://github.com/eigerco/beerus/wiki/Weekly-Updates
