@@ -1,4 +1,5 @@
 Weekly Updates:
+- [2024-12-16](https://github.com/eigerco/beerus/wiki/2024%E2%80%9012%E2%80%9023)
 - [2024-12-16](https://github.com/eigerco/beerus/wiki/2024%E2%80%9012%E2%80%9016)
 - [2024-12-09](https://github.com/eigerco/beerus/wiki/2024%E2%80%9012%E2%80%9009)
 - [2024-12-02](https://github.com/eigerco/beerus/wiki/2024%E2%80%9012%E2%80%9002)
